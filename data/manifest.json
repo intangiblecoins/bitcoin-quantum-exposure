@@ -1,0 +1,14 @@
+{
+ "method_version": "2026-12-28",
+ "scans": 36,
+ "first_scan_height": 951143,
+ "last_scan_height": 981866,
+ "cubes": [
+  981866
+ ],
+ "output_exposure_rows": 52456,
+ "output_exposure_blocks": 6557,
+ "output_exposure_first_date": "2009-01-03",
+ "output_exposure_last_date": "2026-12-27",
+ "output_exposure_last_height": 981866
+}
